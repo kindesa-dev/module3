@@ -5,7 +5,7 @@ import Filter from './components/Filter.jsx';
 import StudentList from './components/StudentList.jsx';
 import studentsData from './data/students.js';
 
-const departments = [
+const departments = [ 
   ...new Set(studentsData.map((student) => student.department)),
 ].sort();
 
